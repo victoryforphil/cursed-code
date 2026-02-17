@@ -1,0 +1,37 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "typescript"
+stack: "backend"
+type: "library"
+dependsOn:
+  - "core"
+  - "runtime_compose"
+
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+
+  build:
+    command: "bun run build"
+    deps:
+      - "runtime_compose:build"
+    inputs:
+      - "src/**/*"
+      - "test/**/*"
+      - "package.json"
+      - "tsconfig.json"
+      - "/tsconfig.base.json"
+    outputs:
+      - "dist/**/*"
+
+  check:
+    command: "bun run check"
+    deps:
+      - "runtime_compose:check"
+
+  test:
+    command: "bun run test"
+    deps:
+      - "runtime_compose:test"

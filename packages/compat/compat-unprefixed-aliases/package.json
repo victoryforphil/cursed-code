@@ -1,0 +1,17 @@
+{
+  "name": "@cursedcode/compat-unprefixed-aliases",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "bun test",
+    "check": "bun test",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/core": "workspace:*"
+  }
+}

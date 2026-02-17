@@ -1,0 +1,26 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+language: "typescript"
+type: "application"
+dependsOn:
+  - "runtime_compose"
+  - "agent_sisyphus"
+  - "agent_prometheus"
+  - "agent_atlas"
+  - "agent_hephaestus"
+  - "agent_oracle"
+  - "agent_librarian"
+  - "agent_explore"
+  - "agent_multimodal_looker"
+  - "agent_metis"
+  - "agent_momus"
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+  build:
+    command: "bun run build"
+  check:
+    command: "bun run check"
+  test:
+    command: "bun run test"

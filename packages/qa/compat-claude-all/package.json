@@ -1,0 +1,19 @@
+{
+  "name": "@cursedcode/compat-claude-all",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "build": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/compat-claude-commands": "workspace:*",
+    "@cursedcode/compat-claude-skills": "workspace:*",
+    "@cursedcode/compat-claude-agents": "workspace:*",
+    "@cursedcode/compat-claude-mcp": "workspace:*",
+    "@cursedcode/compat-claude-hooks": "workspace:*",
+    "@cursedcode/compat-claude-artifacts": "workspace:*"
+  }
+}

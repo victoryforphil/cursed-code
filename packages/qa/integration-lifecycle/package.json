@@ -1,0 +1,17 @@
+{
+  "name": "@cursedcode/integration-lifecycle",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "build": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/bg-tasks": "workspace:*",
+    "@cursedcode/tmux-subagents": "workspace:*",
+    "@cursedcode/hooks-continuation": "workspace:*",
+    "@cursedcode/hooks-session": "workspace:*"
+  }
+}

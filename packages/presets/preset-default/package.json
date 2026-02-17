@@ -1,0 +1,26 @@
+{
+  "name": "@cursedcode/preset-default",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "bun test",
+    "check": "bun test",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/skill-loader-core": "workspace:*",
+    "@cursedcode/skill-runtime": "workspace:*",
+    "@cursedcode/skill-mcp-runtime": "workspace:*",
+    "@cursedcode/command-loader": "workspace:*",
+    "@cursedcode/command-builtin-pack": "workspace:*",
+    "@cursedcode/mcp-pack-default": "workspace:*",
+    "@cursedcode/tools-search": "workspace:*",
+    "@cursedcode/tools-ast": "workspace:*",
+    "@cursedcode/tools-session": "workspace:*"
+  }
+}

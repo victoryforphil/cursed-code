@@ -1,0 +1,16 @@
+{
+  "name": "@cursedcode/tools-static",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "build": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/tools-ast": "workspace:*",
+    "@cursedcode/tools-search": "workspace:*",
+    "@cursedcode/tools-session": "workspace:*"
+  }
+}

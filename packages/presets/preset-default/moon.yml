@@ -1,0 +1,27 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "typescript"
+type: "library"
+dependsOn:
+  - "runtime_compose"
+  - "skill_loader"
+  - "skill_runtime"
+  - "skill_mcp_runtime"
+  - "command_loader"
+  - "command_builtin"
+  - "mcp_pack_default"
+  - "tools_search"
+  - "tools_ast"
+  - "tools_session"
+
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+  build:
+    command: "bun run build"
+  check:
+    command: "bun run check"
+  test:
+    command: "bun run test"

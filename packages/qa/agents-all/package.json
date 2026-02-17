@@ -1,0 +1,23 @@
+{
+  "name": "@cursedcode/agents-all",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "build": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/agent-sisyphus": "workspace:*",
+    "@cursedcode/agent-prometheus": "workspace:*",
+    "@cursedcode/agent-atlas": "workspace:*",
+    "@cursedcode/agent-hephaestus": "workspace:*",
+    "@cursedcode/agent-oracle": "workspace:*",
+    "@cursedcode/agent-librarian": "workspace:*",
+    "@cursedcode/agent-explore": "workspace:*",
+    "@cursedcode/agent-multimodal-looker": "workspace:*",
+    "@cursedcode/agent-metis": "workspace:*",
+    "@cursedcode/agent-momus": "workspace:*"
+  }
+}

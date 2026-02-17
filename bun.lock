@@ -1,0 +1,492 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "cursed-code",
+      "devDependencies": {
+        "@types/bun": "1.3.0",
+        "typescript": "5.9.2",
+      },
+    },
+    "packages/agents/agent-atlas": {
+      "name": "@cursedcode/agent-atlas",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-explore": {
+      "name": "@cursedcode/agent-explore",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-hephaestus": {
+      "name": "@cursedcode/agent-hephaestus",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-librarian": {
+      "name": "@cursedcode/agent-librarian",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-metis": {
+      "name": "@cursedcode/agent-metis",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-momus": {
+      "name": "@cursedcode/agent-momus",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-multimodal-looker": {
+      "name": "@cursedcode/agent-multimodal-looker",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-oracle": {
+      "name": "@cursedcode/agent-oracle",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-prometheus": {
+      "name": "@cursedcode/agent-prometheus",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/agents/agent-sisyphus": {
+      "name": "@cursedcode/agent-sisyphus",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/commands/command-builtin-pack": {
+      "name": "@cursedcode/command-builtin-pack",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/commands/command-loader": {
+      "name": "@cursedcode/command-loader",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-agents": {
+      "name": "@cursedcode/compat-claude-agents",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-artifacts": {
+      "name": "@cursedcode/compat-claude-artifacts",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-commands": {
+      "name": "@cursedcode/compat-claude-commands",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-hooks": {
+      "name": "@cursedcode/compat-claude-hooks",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-mcp": {
+      "name": "@cursedcode/compat-claude-mcp",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-claude-skills": {
+      "name": "@cursedcode/compat-claude-skills",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/compat/compat-unprefixed-aliases": {
+      "name": "@cursedcode/compat-unprefixed-aliases",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/core/core": {
+      "name": "@cursedcode/core",
+      "version": "0.1.0",
+    },
+    "packages/hooks/hooks-continuation": {
+      "name": "@cursedcode/hooks-continuation",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/hooks/hooks-guard": {
+      "name": "@cursedcode/hooks-guard",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/hooks/hooks-productivity": {
+      "name": "@cursedcode/hooks-productivity",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/hooks/hooks-session": {
+      "name": "@cursedcode/hooks-session",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/hooks/hooks-transform": {
+      "name": "@cursedcode/hooks-transform",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/lifecycle/bg-tasks": {
+      "name": "@cursedcode/bg-tasks",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/lifecycle/tmux-subagents": {
+      "name": "@cursedcode/tmux-subagents",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/mcp/mcp-oauth": {
+      "name": "@cursedcode/mcp-oauth",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/mcp/mcp-pack-default": {
+      "name": "@cursedcode/mcp-pack-default",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/presets/preset-default": {
+      "name": "@cursedcode/preset-default",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/command-builtin-pack": "workspace:*",
+        "@cursedcode/command-loader": "workspace:*",
+        "@cursedcode/mcp-pack-default": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+        "@cursedcode/skill-loader-core": "workspace:*",
+        "@cursedcode/skill-mcp-runtime": "workspace:*",
+        "@cursedcode/skill-runtime": "workspace:*",
+        "@cursedcode/tools-ast": "workspace:*",
+        "@cursedcode/tools-search": "workspace:*",
+        "@cursedcode/tools-session": "workspace:*",
+      },
+    },
+    "packages/presets/preset-full": {
+      "name": "@cursedcode/preset-full",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/preset-default": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+        "@cursedcode/tools-interactive-shell": "workspace:*",
+      },
+    },
+    "packages/presets/preset-minimal": {
+      "name": "@cursedcode/preset-minimal",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+      },
+    },
+    "packages/qa/agents-all": {
+      "name": "@cursedcode/agents-all",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/agent-atlas": "workspace:*",
+        "@cursedcode/agent-explore": "workspace:*",
+        "@cursedcode/agent-hephaestus": "workspace:*",
+        "@cursedcode/agent-librarian": "workspace:*",
+        "@cursedcode/agent-metis": "workspace:*",
+        "@cursedcode/agent-momus": "workspace:*",
+        "@cursedcode/agent-multimodal-looker": "workspace:*",
+        "@cursedcode/agent-oracle": "workspace:*",
+        "@cursedcode/agent-prometheus": "workspace:*",
+        "@cursedcode/agent-sisyphus": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+      },
+    },
+    "packages/qa/compat-aliases": {
+      "name": "@cursedcode/compat-aliases",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/compat-unprefixed-aliases": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+      },
+    },
+    "packages/qa/compat-claude-all": {
+      "name": "@cursedcode/compat-claude-all",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/compat-claude-agents": "workspace:*",
+        "@cursedcode/compat-claude-artifacts": "workspace:*",
+        "@cursedcode/compat-claude-commands": "workspace:*",
+        "@cursedcode/compat-claude-hooks": "workspace:*",
+        "@cursedcode/compat-claude-mcp": "workspace:*",
+        "@cursedcode/compat-claude-skills": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+      },
+    },
+    "packages/qa/hooks-all": {
+      "name": "@cursedcode/hooks-all",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/hooks-continuation": "workspace:*",
+        "@cursedcode/hooks-guard": "workspace:*",
+        "@cursedcode/hooks-productivity": "workspace:*",
+        "@cursedcode/hooks-session": "workspace:*",
+        "@cursedcode/hooks-transform": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+      },
+    },
+    "packages/qa/integration-lifecycle": {
+      "name": "@cursedcode/integration-lifecycle",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/bg-tasks": "workspace:*",
+        "@cursedcode/hooks-continuation": "workspace:*",
+        "@cursedcode/hooks-session": "workspace:*",
+        "@cursedcode/runtime-compose": "workspace:*",
+        "@cursedcode/tmux-subagents": "workspace:*",
+      },
+    },
+    "packages/qa/parity": {
+      "name": "@cursedcode/parity",
+      "version": "0.1.0",
+    },
+    "packages/qa/release-checks": {
+      "name": "@cursedcode/release-checks",
+      "version": "0.1.0",
+    },
+    "packages/qa/tools-static": {
+      "name": "@cursedcode/tools-static",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/runtime-compose": "workspace:*",
+        "@cursedcode/tools-ast": "workspace:*",
+        "@cursedcode/tools-search": "workspace:*",
+        "@cursedcode/tools-session": "workspace:*",
+      },
+    },
+    "packages/runtime/runtime-compose": {
+      "name": "@cursedcode/runtime-compose",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/skills/skill-loader-core": {
+      "name": "@cursedcode/skill-loader-core",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/skills/skill-mcp-runtime": {
+      "name": "@cursedcode/skill-mcp-runtime",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/skills/skill-runtime": {
+      "name": "@cursedcode/skill-runtime",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/tools/tools-ast": {
+      "name": "@cursedcode/tools-ast",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/tools/tools-interactive-shell": {
+      "name": "@cursedcode/tools-interactive-shell",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/tools/tools-search": {
+      "name": "@cursedcode/tools-search",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+    "packages/tools/tools-session": {
+      "name": "@cursedcode/tools-session",
+      "version": "0.1.0",
+      "dependencies": {
+        "@cursedcode/core": "workspace:*",
+      },
+    },
+  },
+  "packages": {
+    "@cursedcode/agent-atlas": ["@cursedcode/agent-atlas@workspace:packages/agents/agent-atlas"],
+
+    "@cursedcode/agent-explore": ["@cursedcode/agent-explore@workspace:packages/agents/agent-explore"],
+
+    "@cursedcode/agent-hephaestus": ["@cursedcode/agent-hephaestus@workspace:packages/agents/agent-hephaestus"],
+
+    "@cursedcode/agent-librarian": ["@cursedcode/agent-librarian@workspace:packages/agents/agent-librarian"],
+
+    "@cursedcode/agent-metis": ["@cursedcode/agent-metis@workspace:packages/agents/agent-metis"],
+
+    "@cursedcode/agent-momus": ["@cursedcode/agent-momus@workspace:packages/agents/agent-momus"],
+
+    "@cursedcode/agent-multimodal-looker": ["@cursedcode/agent-multimodal-looker@workspace:packages/agents/agent-multimodal-looker"],
+
+    "@cursedcode/agent-oracle": ["@cursedcode/agent-oracle@workspace:packages/agents/agent-oracle"],
+
+    "@cursedcode/agent-prometheus": ["@cursedcode/agent-prometheus@workspace:packages/agents/agent-prometheus"],
+
+    "@cursedcode/agent-sisyphus": ["@cursedcode/agent-sisyphus@workspace:packages/agents/agent-sisyphus"],
+
+    "@cursedcode/agents-all": ["@cursedcode/agents-all@workspace:packages/qa/agents-all"],
+
+    "@cursedcode/bg-tasks": ["@cursedcode/bg-tasks@workspace:packages/lifecycle/bg-tasks"],
+
+    "@cursedcode/command-builtin-pack": ["@cursedcode/command-builtin-pack@workspace:packages/commands/command-builtin-pack"],
+
+    "@cursedcode/command-loader": ["@cursedcode/command-loader@workspace:packages/commands/command-loader"],
+
+    "@cursedcode/compat-aliases": ["@cursedcode/compat-aliases@workspace:packages/qa/compat-aliases"],
+
+    "@cursedcode/compat-claude-agents": ["@cursedcode/compat-claude-agents@workspace:packages/compat/compat-claude-agents"],
+
+    "@cursedcode/compat-claude-all": ["@cursedcode/compat-claude-all@workspace:packages/qa/compat-claude-all"],
+
+    "@cursedcode/compat-claude-artifacts": ["@cursedcode/compat-claude-artifacts@workspace:packages/compat/compat-claude-artifacts"],
+
+    "@cursedcode/compat-claude-commands": ["@cursedcode/compat-claude-commands@workspace:packages/compat/compat-claude-commands"],
+
+    "@cursedcode/compat-claude-hooks": ["@cursedcode/compat-claude-hooks@workspace:packages/compat/compat-claude-hooks"],
+
+    "@cursedcode/compat-claude-mcp": ["@cursedcode/compat-claude-mcp@workspace:packages/compat/compat-claude-mcp"],
+
+    "@cursedcode/compat-claude-skills": ["@cursedcode/compat-claude-skills@workspace:packages/compat/compat-claude-skills"],
+
+    "@cursedcode/compat-unprefixed-aliases": ["@cursedcode/compat-unprefixed-aliases@workspace:packages/compat/compat-unprefixed-aliases"],
+
+    "@cursedcode/core": ["@cursedcode/core@workspace:packages/core/core"],
+
+    "@cursedcode/hooks-all": ["@cursedcode/hooks-all@workspace:packages/qa/hooks-all"],
+
+    "@cursedcode/hooks-continuation": ["@cursedcode/hooks-continuation@workspace:packages/hooks/hooks-continuation"],
+
+    "@cursedcode/hooks-guard": ["@cursedcode/hooks-guard@workspace:packages/hooks/hooks-guard"],
+
+    "@cursedcode/hooks-productivity": ["@cursedcode/hooks-productivity@workspace:packages/hooks/hooks-productivity"],
+
+    "@cursedcode/hooks-session": ["@cursedcode/hooks-session@workspace:packages/hooks/hooks-session"],
+
+    "@cursedcode/hooks-transform": ["@cursedcode/hooks-transform@workspace:packages/hooks/hooks-transform"],
+
+    "@cursedcode/integration-lifecycle": ["@cursedcode/integration-lifecycle@workspace:packages/qa/integration-lifecycle"],
+
+    "@cursedcode/mcp-oauth": ["@cursedcode/mcp-oauth@workspace:packages/mcp/mcp-oauth"],
+
+    "@cursedcode/mcp-pack-default": ["@cursedcode/mcp-pack-default@workspace:packages/mcp/mcp-pack-default"],
+
+    "@cursedcode/parity": ["@cursedcode/parity@workspace:packages/qa/parity"],
+
+    "@cursedcode/preset-default": ["@cursedcode/preset-default@workspace:packages/presets/preset-default"],
+
+    "@cursedcode/preset-full": ["@cursedcode/preset-full@workspace:packages/presets/preset-full"],
+
+    "@cursedcode/preset-minimal": ["@cursedcode/preset-minimal@workspace:packages/presets/preset-minimal"],
+
+    "@cursedcode/release-checks": ["@cursedcode/release-checks@workspace:packages/qa/release-checks"],
+
+    "@cursedcode/runtime-compose": ["@cursedcode/runtime-compose@workspace:packages/runtime/runtime-compose"],
+
+    "@cursedcode/skill-loader-core": ["@cursedcode/skill-loader-core@workspace:packages/skills/skill-loader-core"],
+
+    "@cursedcode/skill-mcp-runtime": ["@cursedcode/skill-mcp-runtime@workspace:packages/skills/skill-mcp-runtime"],
+
+    "@cursedcode/skill-runtime": ["@cursedcode/skill-runtime@workspace:packages/skills/skill-runtime"],
+
+    "@cursedcode/tmux-subagents": ["@cursedcode/tmux-subagents@workspace:packages/lifecycle/tmux-subagents"],
+
+    "@cursedcode/tools-ast": ["@cursedcode/tools-ast@workspace:packages/tools/tools-ast"],
+
+    "@cursedcode/tools-interactive-shell": ["@cursedcode/tools-interactive-shell@workspace:packages/tools/tools-interactive-shell"],
+
+    "@cursedcode/tools-search": ["@cursedcode/tools-search@workspace:packages/tools/tools-search"],
+
+    "@cursedcode/tools-session": ["@cursedcode/tools-session@workspace:packages/tools/tools-session"],
+
+    "@cursedcode/tools-static": ["@cursedcode/tools-static@workspace:packages/qa/tools-static"],
+
+    "@types/bun": ["@types/bun@1.3.0", "", { "dependencies": { "bun-types": "1.3.0" } }, "sha512-+lAGCYjXjip2qY375xX/scJeVRmZ5cY0wyHYyCYxNcdEXrQ4AOe3gACgd4iQ8ksOslJtW4VNxBJ8llUwc3a6AA=="],
+
+    "@types/node": ["@types/node@25.2.3", "", { "dependencies": { "undici-types": "~7.16.0" } }, "sha512-m0jEgYlYz+mDJZ2+F4v8D1AyQb+QzsNqRuI7xg1VQX/KlKS0qT9r1Mo16yo5F/MtifXFgaofIFsdFMox2SxIbQ=="],
+
+    "@types/react": ["@types/react@19.2.14", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-ilcTH/UniCkMdtexkoCN0bI7pMcJDvmQFPvuPvmEaYA/NSfFTAgdUSLAoVjaRJm7+6PvcM+q1zYOwS4wTYMF9w=="],
+
+    "bun-types": ["bun-types@1.3.0", "", { "dependencies": { "@types/node": "*" }, "peerDependencies": { "@types/react": "^19" } }, "sha512-u8X0thhx+yJ0KmkxuEo9HAtdfgCBaM/aI9K90VQcQioAmkVp3SG3FkwWGibUFz3WdXAdcsqOcbU40lK7tbHdkQ=="],
+
+    "csstype": ["csstype@3.2.3", "", {}, "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ=="],
+
+    "typescript": ["typescript@5.9.2", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-CWBzXQrc/qOkhidw1OzBTQuYRbfyxDXJMVJ1XNwUHGROVmuaeiEm3OslpZ1RV96d7SKKjZKrSJu3+t/xlw3R9A=="],
+
+    "undici-types": ["undici-types@7.16.0", "", {}, "sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw=="],
+  }
+}

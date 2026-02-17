@@ -1,0 +1,14 @@
+{
+  "name": "@cursedcode/compat-aliases",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun test",
+    "build": "bun test"
+  },
+  "dependencies": {
+    "@cursedcode/runtime-compose": "workspace:*",
+    "@cursedcode/compat-unprefixed-aliases": "workspace:*"
+  }
+}

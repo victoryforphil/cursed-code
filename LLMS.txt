@@ -1,0 +1,21 @@
+# LLM / Agent Setup Notes
+
+This file holds AI-assistant-specific workspace setup details.
+
+## Local assistant assets
+
+- `.opencode/agents/*`: local subagent definitions.
+- `.opencode/commands/*`: local slash-style command templates.
+- `.opencode/skills/*`: local reusable skill packs.
+
+## Workspace behavior references
+
+- `AGENTS.md`: contributor and architecture guardrails.
+- `STYLE.md`: coding style and engineering principles.
+- `docs/plans/mvp_1/*`: staged implementation plan and parity tracking.
+
+## Runtime naming policy
+
+- Agent IDs use `cursed-`.
+- Tool IDs use `cursed_`.
+- Unprefixed names are compatibility-only via `@cursedcode/compat-unprefixed-aliases`.

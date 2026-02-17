@@ -1,0 +1,20 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "typescript"
+type: "library"
+dependsOn:
+  - "preset_default"
+  - "runtime_compose"
+  - "tools_interactive_shell"
+
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+  build:
+    command: "bun run build"
+  check:
+    command: "bun run check"
+  test:
+    command: "bun run test"

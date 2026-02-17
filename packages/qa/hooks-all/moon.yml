@@ -1,0 +1,21 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+language: "typescript"
+type: "application"
+dependsOn:
+  - "runtime_compose"
+  - "hooks_session"
+  - "hooks_guard"
+  - "hooks_transform"
+  - "hooks_continuation"
+  - "hooks_productivity"
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+  build:
+    command: "bun run build"
+  check:
+    command: "bun run check"
+  test:
+    command: "bun run test"

@@ -1,0 +1,28 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: "typescript"
+stack: "backend"
+type: "library"
+
+tasks:
+  install:
+    command: "bun install"
+    options:
+      cache: false
+
+  build:
+    command: "bun run build"
+    inputs:
+      - "src/**/*"
+      - "test/**/*"
+      - "package.json"
+      - "tsconfig.json"
+      - "/tsconfig.base.json"
+    outputs:
+      - "dist/**/*"
+
+  check:
+    command: "bun run check"
+
+  test:
+    command: "bun run test"
