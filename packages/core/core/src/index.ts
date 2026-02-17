@@ -77,6 +77,48 @@ export type ComposedRuntime = {
   hooks: HookManifest[];
 };
 
+export type ModelCategoryConfig = {
+  defaultProvider?: string;
+  providers?: Record<
+    string,
+    {
+      defaultModel?: string;
+      categories?: Record<string, string>;
+    }
+  >;
+  categories?: Record<
+    string,
+    {
+      model?: string;
+      provider?: string;
+    }
+  >;
+  agents?: Record<
+    string,
+    {
+      model?: string;
+      category?: string;
+      provider?: string;
+    }
+  >;
+};
+
+export type ResolveModelCategoryInput = {
+  agent: AgentManifest;
+  config: ModelCategoryConfig;
+  request?: {
+    model?: string;
+    category?: string;
+    provider?: string;
+  };
+};
+
+export type ResolvedModelCategory = {
+  provider: string;
+  category?: string;
+  model: string;
+};
+
 const SLOT_WEIGHT: Record<HookSlot, number> = {
   pre: 10,
   default: 20,
@@ -206,6 +248,47 @@ export function composePlugins(plugins: CursePlugin[], options: ComposeOptions =
     agents: plugins.flatMap((plugin) => plugin.agents ?? []),
     tools: plugins.flatMap((plugin) => plugin.tools ?? []),
     hooks,
+  };
+}
+
+export function resolveModelCategory(input: ResolveModelCategoryInput): ResolvedModelCategory {
+  const { agent, config, request } = input;
+  const agentOverride = config.agents?.[agent.id];
+
+  const category =
+    request?.category ??
+    agentOverride?.category ??
+    agent.category;
+
+  const providerFromCategory = category ? config.categories?.[category]?.provider : undefined;
+  const provider =
+    request?.provider ??
+    agentOverride?.provider ??
+    providerFromCategory ??
+    config.defaultProvider ??
+    "default";
+
+  const providerConfig = config.providers?.[provider];
+  const modelFromProviderCategory = category
+    ? providerConfig?.categories?.[category]
+    : undefined;
+  const modelFromCategory = category
+    ? config.categories?.[category]?.model
+    : undefined;
+
+  const model =
+    request?.model ??
+    agentOverride?.model ??
+    modelFromProviderCategory ??
+    modelFromCategory ??
+    agent.model ??
+    providerConfig?.defaultModel ??
+    "unknown-model";
+
+  return {
+    provider,
+    category,
+    model,
   };
 }
 

@@ -97,6 +97,7 @@ Compatibility mode (unprefixed aliases enabled):
 ## More docs
 
 - `LLMS.txt`
+- `TESTING.md`
 - `docs/presets.md`
 - `docs/migration-from-oh-my-opencode.md`
 - `docs/release-checklist.md`

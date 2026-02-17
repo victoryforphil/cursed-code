@@ -2,6 +2,7 @@ import { describe, expect, it } from "bun:test";
 import {
   composePlugins,
   createPlugin,
+  resolveModelCategory,
   sortHooks,
   type HookManifest,
 } from "../src/index";
@@ -111,5 +112,86 @@ describe("hook sorting", () => {
     ];
 
     expect(sortHooks(hooks).map((hook) => hook.id)).toEqual(["one", "two", "three"]);
+  });
+});
+
+describe("model/category resolution", () => {
+  it("uses deterministic precedence across request, agent override, category, and provider defaults", () => {
+    const config = {
+      defaultProvider: "anthropic",
+      providers: {
+        anthropic: {
+          defaultModel: "claude-sonnet",
+          categories: {
+            planning: "claude-opus",
+          },
+        },
+      },
+      categories: {
+        planning: {
+          model: "category-model",
+          provider: "anthropic",
+        },
+      },
+      agents: {
+        "cursed-sisyphus": {
+          model: "agent-override-model",
+          category: "planning",
+        },
+      },
+    };
+
+    const baseAgent = {
+      id: "cursed-sisyphus",
+      name: "Sisyphus",
+      description: "Main",
+      model: "agent-model",
+      category: "coding",
+    };
+
+    expect(resolveModelCategory({ agent: baseAgent, config })).toEqual({
+      provider: "anthropic",
+      category: "planning",
+      model: "agent-override-model",
+    });
+
+    expect(
+      resolveModelCategory({
+        agent: baseAgent,
+        config,
+        request: { category: "planning" },
+      }),
+    ).toEqual({
+      provider: "anthropic",
+      category: "planning",
+      model: "agent-override-model",
+    });
+
+    expect(
+      resolveModelCategory({
+        agent: baseAgent,
+        config,
+        request: { category: "planning", model: "request-model" },
+      }),
+    ).toEqual({
+      provider: "anthropic",
+      category: "planning",
+      model: "request-model",
+    });
+
+    expect(
+      resolveModelCategory({
+        agent: {
+          id: "cursed-atlas",
+          name: "Atlas",
+          description: "Lifecycle",
+        },
+        config,
+      }),
+    ).toEqual({
+      provider: "anthropic",
+      category: undefined,
+      model: "claude-sonnet",
+    });
   });
 });
