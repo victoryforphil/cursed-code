@@ -42,3 +42,28 @@ Status:
 
 - Keep this matrix updated at each stage completion.
 - Any `intentional deviation` row requires a rationale note in PR/commit messages and stage summary.
+
+## Next-wave hardening backlog
+
+### Priority A (close in-progress rows)
+
+| Row | Required fixture parity work | Exit verification | Target status |
+|---|---|---|---|
+| Model/category resolution precedence | Add fixture set for provider/category/agent fallback precedence and override order from upstream config docs. | `moon run core:test` + new `model/category` fixture suite | validated |
+| Background task delegation | Add lifecycle fixtures for launch, complete, cancel, stale cleanup, and callback ordering. | `moon run integration_lifecycle:test` + background lifecycle fixtures | validated |
+| tmux subagent + interactive terminal orchestration | Add fixtures for tmux session creation/cleanup and interactive shell attach/detach behaviors. | `moon run integration_lifecycle:test` + tmux/interactive shell fixtures | validated |
+| Context injection and transforms | Add transform-order fixtures for context injectors, validators, and post-transform shape checks. | `moon run hooks_all:test` + transform order fixtures | validated |
+
+### Priority B (start remaining not-started rows)
+
+| Row | Required implementation/verification work | Exit verification | Target status |
+|---|---|---|---|
+| LSP toolset | Implement `@cursedcode/tools-lsp` with contract tests for `lsp_*` actions and error envelopes. | new `moon run tools_lsp:test` + preset integration check | in progress |
+| Config locations and JSONC support | Implement config loader/parser parity for user/project locations and JSONC handling behavior. | new config parser fixture suite in core (`moon run core:test`) | in progress |
+
+### Promotion rule
+
+- A row moves from `in progress` to `validated` only when:
+  - fixture corpus is committed,
+  - parity behavior is asserted by tests,
+  - verification command is recorded in this matrix.
